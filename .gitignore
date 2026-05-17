@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# Local data dirs (generated at runtime)
+uploads/
+data/
+logs/
+*.log
+.pids
+
+# SQLite vector store
+*.db
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Alembic
+app/db/migrations/versions/*.pyc
+
+# Pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
